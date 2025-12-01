@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "حوالاتي",
+    "slug": "hawalaty",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.yourcompany.debtmanager",
+      "versionCode": 1
+    },
+    "extra": {
+      "englishName": "Hawalaty - Debt Manager"
+    }
+  }
+}
